@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.tpot-state/
+.tpot-runtime/
+phishing-domains.json
+node_modules/

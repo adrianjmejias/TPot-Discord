@@ -1,0 +1,22 @@
+{
+  "name": "tpot-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Set up and manage the TPOT Discord through its official bot API.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "preview": "node src/cli.mjs preview",
+    "invite": "node src/cli.mjs invite",
+    "plan": "node --env-file-if-exists=.env src/cli.mjs plan",
+    "apply": "node --env-file-if-exists=.env src/cli.mjs apply",
+    "watch-spam": "node --env-file-if-exists=.env src/watch-spam.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "discord.js": "14.27.0"
+  }
+}
