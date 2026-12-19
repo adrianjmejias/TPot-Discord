@@ -1,8 +1,12 @@
 # TPOT Tools
 
-TPOT Tools is a Discord bot that sets up the TPOT server from a configuration file. Run it on demand from Node.js 22 or later. Members use Discord's own Channels & Roles after setup.
+TPOT Tools runs automatic scam moderation on **TPot People**. It checks new posts and Discord AutoMod events. When a post meets the scam rules, it bans the account, deletes the matching posts, and records the action in the private `#mod-log`.
 
-The bot uses Discord's official HTTP API. It creates categories, text channels, voice channels, forum channels, forum tags, roles, and starter posts. It can also publish Community Onboarding. It records Discord IDs locally so that later runs can find the same items. It keeps existing messages, preserves extra forum tags, and prints its proposed changes in plan mode.
+- **Members** can use Discord as usual and post ordinary links. TPOT Tools has no command prefix or slash commands.
+- **Moderators** can review actions in `#mod-log`.
+- **Server owners and developers** can use the terminal commands below to configure a server. These commands require Node.js 22 or later.
+
+The setup commands use Discord's official HTTP API to create categories, text channels, voice channels, forum channels, forum tags, roles, and starter posts. They can also publish Community Onboarding. TPOT Tools records Discord IDs locally so later runs can find the same items. Plan mode shows the proposed changes before you apply them.
 
 ## First run
 
